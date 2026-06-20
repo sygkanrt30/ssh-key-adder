@@ -77,13 +77,6 @@ Add a custom key from Windows path:
 ssh-add-key "C:\Users\username\.ssh\custom_key"
 ```
 
-## Environment Variables
-
-| Variable | Description |
-|----------|-------------|
-| `SSH_KEY_PATH` | Default key path to use when no argument is provided |
-| `SSH_AGENT_PID` | Used to check if ssh-agent is already running |
-
 ## Troubleshooting
 
 **Error: key file not found**
